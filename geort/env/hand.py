@@ -61,7 +61,6 @@ class HandKinematicModel:
 
         if hand is not None:
             self.hand = hand
-
         else:
             loader = scene.create_urdf_loader()
             self.hand = loader.load(hand_urdf)
@@ -75,8 +74,8 @@ class HandKinematicModel:
 
         # Setup hand dofs.
         self.all_joints = get_active_joints(self.hand, joint_names)
+        
         all_limits = [joint.get_limits() for joint in self.all_joints]
-
         self.joint_names = joint_names
         self.user_idx_to_sim_idx = get_active_joint_indices(self.hand, joint_names)
         print("User-to-Sim Joint", self.user_idx_to_sim_idx)
@@ -184,6 +183,7 @@ class HandKinematicModel:
         for i in range(len(qpos)):
             self.all_joints[i].set_drive_target(self.qpos_target[i])
 
+
 class HandViewerEnv:
     def __init__(self, model):
         scene = model.get_scene()
@@ -224,10 +224,15 @@ if __name__ == '__main__':
     dof_lower, dof_upper = model.get_joint_limit()
 
     steps = 0
+    import time
     while True:
         viewer_env.update()
 
         steps += 1
         if steps % 30 == 0:
-            targets = np.random.uniform(0, 1, n_dof) * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
+            # targets = np.random.uniform(0, 1, n_dof) * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
+            targets = (np.zeros( n_dof)+0.1 )* (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
             model.set_qpos_target(targets)
+            print("target:",targets)
+            input("next")
+            

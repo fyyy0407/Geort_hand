@@ -54,7 +54,8 @@ def load_model(tag='', epoch=0):
         model_path = checkpoint_root / f"epoch_{epoch}.pth"
     else:
         model_path = checkpoint_root / f"last.pth"
-    
+    print("model path:",model_path)
+    input()
     config_path = checkpoint_root / "config.json"
     return GeoRTRetargetingModel(model_path=model_path, config_path=config_path)
 

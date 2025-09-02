@@ -8,7 +8,7 @@ from geort.mocap.replay_mocap import ReplayMocap
 from geort.env.hand import HandKinematicModel
 from geort import load_model, get_config
 import argparse
-
+import time
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('-hand', type=str, default='allegro')
@@ -41,6 +41,8 @@ def main():
 
         if result['status'] == 'quit':
             break 
+        
+        # time.sleep(2)
 
 if __name__ == '__main__':
     main()

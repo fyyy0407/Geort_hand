@@ -218,7 +218,7 @@ class GeoRTTrainer:
 
         # Workspace.
         exp_tag = kwargs.get("tag", "")
-        n_epoch = kwargs.get("epoch", 200)
+        n_epoch = kwargs.get("epoch", 2000)
         hand_model_name = self.config["name"]
 
         w_chamfer = kwargs.get("w_chamfer", 80.0)
@@ -260,7 +260,6 @@ class GeoRTTrainer:
 
         human_points = np.load(human_data_path)
         human_points = np.array([human_points[:, idx, :3] for idx in human_finger_idxes]) # [N_finger, N, 3]
-
         point_dataset_human = MultiPointDataset.from_points(human_points, n=20000)
         point_dataloader = DataLoader(point_dataset_human, batch_size=2048, shuffle=True)
 
