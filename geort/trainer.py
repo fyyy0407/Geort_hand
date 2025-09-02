@@ -218,7 +218,7 @@ class GeoRTTrainer:
 
         # Workspace.
         exp_tag = kwargs.get("tag", "")
-        n_epoch = kwargs.get("epoch", 2000)
+        n_epoch = kwargs.get("epoch", 1000)
         hand_model_name = self.config["name"]
 
         w_chamfer = kwargs.get("w_chamfer", 80.0)

@@ -34,7 +34,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -42,7 +42,7 @@
         <mesh
           filename="../meshes/right_hand_link.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <link
     name="right_hand_ee_link">
@@ -74,7 +74,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -82,7 +82,7 @@
         <mesh
           filename="../meshes/right_hand_ee_link.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ee_joint"
@@ -130,7 +130,7 @@
           rgba="0.941 0.941 0.941 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -138,7 +138,7 @@
         <mesh
           filename="../meshes/right_hand_back_link.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_back_joint"
@@ -186,7 +186,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -194,7 +194,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_bend_link.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_bend_joint"
@@ -247,7 +247,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -255,7 +255,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_rota_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_rota_joint1"
@@ -308,7 +308,7 @@
           rgba="0.941 0.941 0.941 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -316,7 +316,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_rotaback_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_rotaback_joint1"
@@ -364,7 +364,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -372,7 +372,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_rota_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_rota_joint2"
@@ -425,7 +425,7 @@
           rgba="0.941 0.941 0.941 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -433,7 +433,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_rotaback_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_rotaback_joint2"
@@ -481,7 +481,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -489,7 +489,7 @@
         <mesh
           filename="../meshes/right_hand_thumb_rota_tip.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_thumb_rota_joint3"
@@ -537,7 +537,7 @@
           rgba="0.055 0.055 0.063 1.0" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -545,7 +545,7 @@
         <mesh
           filename="../meshes/right_hand_index_bend_link.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_bend_joint"
@@ -598,7 +598,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -606,7 +606,7 @@
         <mesh
           filename="../meshes/right_hand_index_rota_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_joint1"
@@ -659,7 +659,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -667,7 +667,7 @@
         <mesh
           filename="../meshes/right_hand_index_rotaback_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_rotaback_joint1"
@@ -715,7 +715,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -723,7 +723,7 @@
         <mesh
           filename="../meshes/right_hand_index_rota_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_joint2"
@@ -776,7 +776,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -784,7 +784,7 @@
         <mesh
           filename="../meshes/right_hand_index_rotaback_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_rotaback_joint2"
@@ -832,7 +832,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -840,7 +840,7 @@
         <mesh
           filename="../meshes/right_hand_index_rota_tip.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_index_rota_joint3"
@@ -888,7 +888,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -896,7 +896,7 @@
         <mesh
           filename="../meshes/right_hand_mid_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_mid_joint1"
@@ -949,7 +949,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -957,7 +957,7 @@
         <mesh
           filename="../meshes/right_hand_midback_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_midback_joint1"
@@ -1005,7 +1005,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1013,7 +1013,7 @@
         <mesh
           filename="../meshes/right_hand_mid_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_mid_joint2"
@@ -1066,7 +1066,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1074,7 +1074,7 @@
         <mesh
           filename="../meshes/right_hand_midback_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_midback_joint2"
@@ -1122,7 +1122,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1130,7 +1130,7 @@
         <mesh
           filename="../meshes/right_hand_mid_tip.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_mid_joint3"
@@ -1178,7 +1178,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1186,7 +1186,7 @@
         <mesh
           filename="../meshes/right_hand_ring_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ring_joint1"
@@ -1239,7 +1239,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1247,7 +1247,7 @@
         <mesh
           filename="../meshes/right_hand_ringback_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ringback_joint1"
@@ -1295,7 +1295,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1303,7 +1303,7 @@
         <mesh
           filename="../meshes/right_hand_ring_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ring_joint2"
@@ -1356,7 +1356,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1364,7 +1364,7 @@
         <mesh
           filename="../meshes/right_hand_ringback_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ringback_joint2"
@@ -1412,7 +1412,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1420,7 +1420,7 @@
         <mesh
           filename="../meshes/right_hand_ring_tip.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_ring_joint3"
@@ -1468,7 +1468,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1476,7 +1476,7 @@
         <mesh
           filename="../meshes/right_hand_pinky_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_pinky_joint1"
@@ -1529,7 +1529,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1537,7 +1537,7 @@
         <mesh
           filename="../meshes/right_hand_pinkyback_link1.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_pinkyback_joint1"
@@ -1585,7 +1585,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1593,7 +1593,7 @@
         <mesh
           filename="../meshes/right_hand_pinky_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_pinky_joint2"
@@ -1646,7 +1646,7 @@
           rgba="0.941 0.941 0.941 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1654,7 +1654,7 @@
         <mesh
           filename="../meshes/right_hand_pinkyback_link2.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_pinkyback_joint2"
@@ -1702,7 +1702,7 @@
           rgba="0.055 0.055 0.063 1" />
       </material>
     </visual>
-    <collision>
+    <!-- <collision>
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -1710,7 +1710,7 @@
         <mesh
           filename="../meshes/right_hand_pinky_tip.STL" />
       </geometry>
-    </collision>
+    </collision> -->
   </link>
   <joint
     name="right_hand_pinky_joint3"

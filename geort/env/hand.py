@@ -222,6 +222,8 @@ if __name__ == '__main__':
     # Control Loop
     n_dof = model.get_n_dof()
     dof_lower, dof_upper = model.get_joint_limit()
+    print("lower limit:",dof_lower)
+    print("upper limit:",dof_upper)
 
     steps = 0
     import time
@@ -230,9 +232,9 @@ if __name__ == '__main__':
 
         steps += 1
         if steps % 30 == 0:
-            # targets = np.random.uniform(0, 1, n_dof) * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
-            targets = (np.zeros( n_dof)+0.1 )* (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
+            targets = np.random.uniform(0, 1, n_dof) * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
+            # targets = (np.zeros( n_dof)+0.1 )* (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
             model.set_qpos_target(targets)
             print("target:",targets)
-            input("next")
-            
+        # input("next")
+        

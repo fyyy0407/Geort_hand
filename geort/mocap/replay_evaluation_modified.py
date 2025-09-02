@@ -10,7 +10,7 @@ import os
 sys.path.append(os.path.abspath(".."))
 from easyrobot.glove.noitom import NoitomGlove
 from geort.mocap.replay_mocap import ReplayMocap
-from geort.env.hand_pybul import HandKinematicModelPB
+from geort.env.hand import HandKinematicModel
 from geort import load_model, get_config
 import argparse
 import numpy as np
@@ -20,7 +20,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('-hand', type=str, default='allegro')
     parser.add_argument('-ckpt_tag', type=str, default='alex')
-    # parser.add_argument('-data', type=str, default='human')
+    parser.add_argument('-data', type=str, default='human')
 
     args = parser.parse_args()
 
@@ -32,18 +32,13 @@ def main():
     mocap = NoitomGlove("192.168.3.104", 7004)  
     # Robot Simulation.
     config = get_config(args.hand)
-    hand = HandKinematicModelPB(
-        urdf_path=config["urdf_path"],
-        n_hand_dof=len(config["joint_order"]),
-        base_link=config["base_link"],
-        joint_names=config["joint_order"],
-        render=True
-    )
-    
+    hand = HandKinematicModel.build_from_config(config, render=True)
+    viewer_env = hand.get_viewer_env()
+
     # Run!
     while True:
         for i in range(10):
-            hand.step()
+            viewer_env.update()
         
         hand_states = mocap._get_states()
         # result = mocap.get()
@@ -55,8 +50,8 @@ def main():
         # if result['status'] == 'quit':
         #     break 
 
-        lower_limit=[ 0., -0.698 , 0., -0.174,  0. , 0.,  0.,  0. , 0. ,0., 0., 0. ]
-        upper_limit= [1.832 ,1.57 , 1.57 , 0.174, 1.919 ,1.919 ,1.919, 1.919, 1.919, 1.919 ,1.919 ,1.919]
+        # lower_limit=[ 0., -0.698 , 0., -0.174,  0. , 0.,  0.,  0. , 0. ,0., 0., 0. ]
+        # upper_limit= [1.832 ,1.57 , 1.57 , 0.174, 1.919 ,1.919 ,1.919, 1.919, 1.919, 1.919 ,1.919 ,1.919]
 
         if len(hand_states["thumb"])==0 or len(hand_states["index"])==0 or len(hand_states["middle"])==0 or len(hand_states["ring"])==0 or len(hand_states["pinky"])==0:
             print("waiting for hand states")

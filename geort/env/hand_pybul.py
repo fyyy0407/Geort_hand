@@ -91,11 +91,13 @@ if __name__ == "__main__":
 
     dof_lower, dof_upper = model.get_joint_limit()
     n_dof = model.get_n_dof()
+    print("lower limit:",dof_lower)
+    print("upper limit:",dof_upper)
 
-    nums=np.linspace(0,1,1000)
+    # nums=np.linspace(0,1,1000)
     for i in range(1000):
         # set mid-range target
-        targets = nums[i] * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
+        targets = np.random.uniform(0, 1, n_dof) * (dof_upper - dof_lower - 1e-7) + dof_lower + 1e-7
         # targets = 0.5 * (dof_lower + dof_upper)
         model.set_qpos_target(targets)
         model.step()
